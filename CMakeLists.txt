@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 # the switch logic, as a library
-add_library(switchlab src/mac.cpp src/vlan.cpp)
+add_library(switchlab src/mac.cpp src/vlan.cpp src/algo.cpp)
 target_include_directories(switchlab PUBLIC include)
 target_compile_options(switchlab PRIVATE -Wall -Wextra -Wpedantic)
 
@@ -18,7 +18,7 @@ FetchContent_Declare(googletest
 FetchContent_MakeAvailable(googletest)
 
 enable_testing()
-add_executable(switchlab_tests tests/test_mac.cpp tests/test_vlan.cpp) 
+add_executable(switchlab_tests tests/test_mac.cpp tests/test_vlan.cpp tests/test_algo.cpp) 
 target_link_libraries(switchlab_tests PRIVATE switchlab GTest::gtest_main)
 target_compile_options(switchlab_tests PRIVATE -Wall -Wextra)
 include(GoogleTest)
