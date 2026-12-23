@@ -1,8 +1,8 @@
 #pragma once
-#include <array>
+#include <vector>
 
 namespace switchlab
 {
-    std::array<int,2> two_sum(const std::array<int,4>& nums,  int target);   // two_sum return integer array of size 2 which contains indices whose sum is equal tot target
+    std::vector<int> two_sum(const std::vector<int>& nums,  int target);   // two_sum return integer array of size 2 which contains indices whose sum is equal tot target
 }
 // namespace switchlab

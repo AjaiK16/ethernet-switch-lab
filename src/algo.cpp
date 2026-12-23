@@ -1,7 +1,8 @@
 #include "switchlab/algo.hpp"
 #include <cstddef>
+
 namespace switchlab{
-std::array<int,2> two_sum(const std::array<int,4>& nums,  int target)
+std::vector<int> two_sum(const std::vector<int>& nums,  int target)
 {
     for (size_t i = 0;i<nums.size();i++)
     {
